@@ -32,7 +32,7 @@ This app helps users input course details, credit hours, and grades to compute t
 git clone https://github.com/hafsalman/GpaCalculationApp
 ```
 
-### 2️⃣ Install Dependencies 
+### 2️⃣ Initialize Expo Project
 
 ``` bash
 npx create-expo-app GPA --template expo-template-blank
